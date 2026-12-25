@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Yash & Sarvangi Wedding Invitation</title>
+<meta name="claude:search" content="An ivory, traditional Indian wedding invitation with a swaying marigold toran and falling petals. Guests read event dates, times and venues and open map links.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Rozha+One&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet"><style>
+h2,h3{font-family:'Rozha One',Georgia,serif;font-weight:400}
+:root{color-scheme:light;--iv:#FBF6E9;--ink:#4A2A22;--red:#8C1C2B;--gold:#B08A3E;--mari:#E8941A;--leaf:#5E7A3A;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--iv);color:var(--ink);font:500 1.15rem/1.6 'Marcellus',Georgia,serif;text-align:center;overflow-x:hidden}
+.toran{display:flex;justify-content:center;overflow:hidden;height:96px;border-top:4px solid var(--red)}
+.toran i{flex:0 0 26px;transform-origin:top;animation:sway 4s ease-in-out infinite alternate;display:flex;flex-direction:column;align-items:center}
+.toran b{width:19px;height:19px;border-radius:50%;margin-top:-3px;background:radial-gradient(circle,#F6B93B 20%,var(--mari) 60%,#C96A0C)}
+.toran i:after{content:"";width:13px;height:24px;background:var(--leaf);border-radius:0 80% 0 80%;transform:rotate(45deg);margin-top:-2px}
+.toran i:nth-child(odd) b:last-of-type{display:none}
+.toran i:nth-child(3n){animation-delay:-2s}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+main{max-width:600px;margin:auto;padding:20px 18px 48px}
+.arch{border:1.5px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:300px 300px 8px 8px;padding:64px 20px 36px;margin:14px 6px 48px}
+.om{font-family:'Tiro Devanagari Sanskrit',serif;color:var(--red);margin-bottom:18px}
+h1{font:400 clamp(2.8rem,13vw,4.4rem)/1.3 'Rozha One',Georgia,serif;color:var(--red)}
+h1 span{display:block;font-size:.45em;color:var(--gold)}
+h2{color:var(--red);font-size:1.5rem;margin:44px 0 16px}
+h2:before{content:"❁";display:block;color:var(--gold)}
+article{border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px;border-radius:4px;padding:22px 16px;margin:0 6px 24px;background:#FFFCF3}
+h3{font-size:1.8rem;color:var(--red)}
+.when{font-weight:700}
+a{display:inline-block;margin-top:14px;padding:7px 22px;border:1px solid var(--red);border-radius:30px;color:var(--red);text-decoration:none}
+a:hover,a:focus-visible{background:var(--red);color:var(--iv)}
+.diya{font-size:2rem;margin-top:36px;animation:glow 2s ease-in-out infinite alternate}
+@keyframes glow{to{filter:drop-shadow(0 0 10px #F6B93B)}}
+.p{position:fixed;top:0;width:9px;height:13px;border-radius:80% 0;background:var(--mari);opacity:.55;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translate(50px,105vh) rotate(400deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.p{display:none}}
+
+.arch{position:relative}
+.arch:before{content:"";position:absolute;top:-6px;left:50%;width:150px;height:150px;margin-left:-75px;border-radius:50%;background:repeating-conic-gradient(var(--gold) 0 6deg,transparent 6deg 15deg);-webkit-mask:radial-gradient(transparent 52%,#000 53% 70%,transparent 71%);mask:radial-gradient(transparent 52%,#000 53% 70%,transparent 71%);opacity:.3;animation:spin 30s linear infinite}
+.om{position:relative}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{background:linear-gradient(100deg,var(--red) 35%,#D9A441 50%,var(--red) 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 5s linear infinite}
+h1 span{-webkit-text-fill-color:var(--gold)}
+@keyframes shine{from{background-position:100% 0}to{background-position:-60% 0}}
+h3{animation:float 3s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-4px)}}
+.r{opacity:0;transform:translateY(40px) scale(.94);transition:.9s}
+.r.in{opacity:1;transform:none}
+.door{position:fixed;inset:0;z-index:9;border:0;padding:0;background:none;cursor:pointer;perspective:1200px;font:inherit}
+.door i{position:absolute;top:0;bottom:0;width:50%;background:repeating-radial-gradient(circle at 50% 50%,#8C1C2B 0 22px,#96242F 22px 24px);border:6px double #D9A441;transition:transform 1.6s ease-in-out}
+.door i:first-child{left:0;transform-origin:left}
+.door i:nth-child(2){right:0;transform-origin:right}
+.door span{position:absolute;left:50%;top:50%;translate:-50% -50%;width:190px;padding:24px 10px;border-radius:100px 100px 12px 12px;background:#FBF6E9;color:#8C1C2B;border:2px solid #B08A3E;font-size:1.25rem;animation:pulse 1.6s ease-in-out infinite alternate}
+@keyframes pulse{to{scale:1.07}}
+.door.open{pointer-events:none}
+.door.open i:first-child{transform:rotateY(-105deg)}
+.door.open i:nth-child(2){transform:rotateY(105deg)}
+.door.open span{display:none}
+@media(prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}.door i{transition:none}}
+</style></head><body>
+<div class="toran" aria-hidden="true"></div><main><header class="arch"><p class="om">॥ श्री गणेशाय नमः ॥</p><p>With immense joy, we invite you to celebrate the wedding of</p><h1>Yash <span>&amp;</span> Sarvangi</h1><p>27th and 28th February, and 1st March 2027<br>Your presence and blessings will make our celebrations truly special!</p></header><section><h2>Saturday, 27th February 2027</h2><article><h3>🌼 Haldi</h3><p class="when">27th February 2027<br>5:00 PM onwards</p><p>Bombay Grain</p><a href="https://share.google/ql3TbwrqFSODPjkgN" target="_blank" rel="noopener">View location</a></article><article><h3>💃 Sangeet</h3><p class="when">27th February 2027<br>7:00 PM onwards</p><p>Bombay Grain</p><a href="https://share.google/ql3TbwrqFSODPjkgN" target="_blank" rel="noopener">View location</a></article></section><section><h2>Sunday, 28th February 2027</h2><article><h3>💍 Wedding</h3><p class="when">28th February 2027<br>7:00 AM onwards</p><p>Bombay Grain</p><a href="https://share.google/ql3TbwrqFSODPjkgN" target="_blank" rel="noopener">View location</a></article></section><section><h2>Monday, 1st March 2027</h2><article><h3>🔥 Grah Shanti</h3><p class="when">1st March 2027<br>9:00 AM onwards</p><p>“Sumeer”, Plot No. 725/726,<br>Sector 11, Iscon Eleven</p><a href="https://maps.app.goo.gl/w3AEhHfVxMw76NtV9" target="_blank" rel="noopener">View location</a></article><article><h3>🎊 Lunch</h3><p class="when">1st March 2027<br>12:30 PM onwards</p><p>Ramwadi, Bhavnagar</p><a href="https://share.google/b4G4PyHTzf8jGYBTJ" target="_blank" rel="noopener">View location</a></article></section>
+<div class="diya" aria-hidden="true">🪔</div><p>Your presence, love, and blessings are our greatest gift.<br>Let’s celebrate this special occasion together!</p><h2>With love,<br>Pandya Family</h2></main><script>const t=document.querySelector('.toran');for(let i=0;i<60;i++)t.insertAdjacentHTML('beforeend','<i>'+'<b></b>'.repeat(3)+'</i>');
+for(let i=0;i<14;i++){const p=document.createElement('div');p.className='p';p.style.cssText=`left:${Math.random()*100}vw;animation-duration:${8+Math.random()*8}s;animation-delay:-${Math.random()*12}s;background:${i%3?'#E8941A':'#B8323F'}`;document.body.append(p)}
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}));
+const d=document.createElement('button');d.className='door';d.innerHTML='<i></i><i></i><span>🪔<br>Yash &amp; Sarvangi<br><small>Tap to open</small></span>';document.body.append(d);d.focus();
+d.onclick=()=>{d.classList.add('open');d.disabled=true;document.querySelectorAll('article,section h2').forEach(a=>{a.classList.add('r');o.observe(a)});
+for(let i=0;i<50;i++){const p=document.createElement('div');p.className='p';p.style.cssText=`left:${Math.random()*100}vw;animation:fall ${2+Math.random()*3}s ${Math.random()}s ease-in 1 both;background:${i%2?'#E8941A':'#B8323F'}`;document.body.append(p);setTimeout(()=>p.remove(),6500)}
+setTimeout(()=>d.remove(),1700)};</script></body></html>
